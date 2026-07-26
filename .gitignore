@@ -1,0 +1,19 @@
+# 向量数据库目录（自动生成，不应提交）
+chroma_db/
+
+# Python 编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境目录
+venv/
+.env/
+
+# 环境变量文件
+.env
+
+# 项目数据（PDF 和模型缓存）
+data/
+hf_cache/

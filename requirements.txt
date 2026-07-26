@@ -1,0 +1,16 @@
+streamlit>=1.30.0
+langchain>=0.2.0
+langchain-community>=0.2.0
+chromadb>=0.4.22
+pypdf>=4.0.0
+sentence-transformers>=2.3.0
+openai>=1.0.0
+streamlit>=1.30.0
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-huggingface>=0.0.1    # ← 新增：修复 HuggingFaceEmbeddings 弃用警告
+chromadb>=0.4.22
+pypdf>=4.0.0
+sentence-transformers>=2.3.0
+openai>=1.0.0
+torchvision>=0.15.0             # ← 新增：修复 transformers 缺少依赖的报错
